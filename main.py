@@ -64,4 +64,5 @@ async def stop(interaction: discord.Interaction):
         )
 
 
-bot.run(TOKEN)
+if __name__ == "__main__":
+    bot.run(TOKEN)
